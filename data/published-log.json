@@ -168,5 +168,21 @@
     "title": "Betting Site Development: Tech Stack & Timeline Guide",
     "url": "https://onebethub.com/en/?p=100",
     "status": "draft"
+  },
+  {
+    "id": "T2-04",
+    "publishedAt": "2026-11-17T07:44:54.307Z",
+    "lang": "ko",
+    "title": "카지노 API 연동 완전 가이드: 게임사·오즈피드 3단계 절차",
+    "url": "https://onebethub.com/casino-api-integration/",
+    "status": "publish"
+  },
+  {
+    "id": "T2-04",
+    "publishedAt": "2026-11-17T07:48:02.330Z",
+    "lang": "en",
+    "title": "Casino API Integration: 3-Step Complete Guide",
+    "url": "https://onebethub.com/en/casino-api-integration-en/",
+    "status": "publish"
   }
 ]
