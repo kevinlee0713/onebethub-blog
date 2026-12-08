@@ -216,5 +216,21 @@
     "title": "BetConstruct Alternatives: Price, Terms & Support",
     "url": "https://onebethub.com/en/betconstruct-alternatives-en/",
     "status": "publish"
+  },
+  {
+    "id": "T2-02",
+    "publishedAt": "2026-12-08T10:53:47.615Z",
+    "lang": "ko",
+    "title": "싱글월렛 솔루션 아키텍처와 통합 정산이 필요한 이유",
+    "url": "https://onebethub.com/?p=126",
+    "status": "draft"
+  },
+  {
+    "id": "T2-02",
+    "publishedAt": "2026-12-08T10:55:35.835Z",
+    "lang": "en",
+    "title": "Single Wallet Solution: Why Unified Settlement Matters",
+    "url": "https://onebethub.com/en/?p=128",
+    "status": "draft"
   }
 ]
